@@ -7,3 +7,6 @@ workers_dev = true
 [[kv_namespaces]]
 binding = "kv"
 id = "891f93aeb4da472ea31330b124c67415"
+
+[observability]
+enabled = true
