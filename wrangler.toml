@@ -1,4 +1,4 @@
-name = "mohsen-bpb"
+name = "mohsen-panel-8k2"
 main = "dist/_worker.js"
 compatibility_date = "2025-09-27"
 compatibility_flags = ["nodejs_compat"]
