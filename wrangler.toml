@@ -1,0 +1,9 @@
+name = "mohsen-bpb"
+main = "dist/_worker.js"
+compatibility_date = "2025-09-27"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+[[kv_namespaces]]
+binding = "kv"
+id = "891f93aeb4da472ea31330b124c67415"
